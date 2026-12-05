@@ -1,0 +1,19 @@
+backend:
+  name: github
+  repo: omidmh377-dotcom/my
+  branch: main
+  base_url: https://decap-cms-oauth.netlify.app
+  auth_endpoint: /auth
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "blog"
+    label: "پست‌ها"
+    folder: "content/blog"
+    create: true
+    fields:
+      - {label: "عنوان", name: "title", widget: "string"}
+      - {label: "تاریخ", name: "date", widget: "datetime"}
+      - {label: "متن", name: "body", widget: "markdown"}
